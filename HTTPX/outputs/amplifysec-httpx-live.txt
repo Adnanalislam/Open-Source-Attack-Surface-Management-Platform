@@ -1,0 +1,6 @@
+https://cpcalendars.amplifysec.com [401] [36] [text/html] [LiteSpeed] [124.217.241.106] [405.799167ms] [Basic,HTTP/3,LiteSpeed]
+https://webdisk.amplifysec.com [401] [36] [text/html] [LiteSpeed] [124.217.241.106] [405.96425ms] [Basic,HTTP/3,LiteSpeed]
+https://cpcontacts.amplifysec.com [401] [36] [text/html] [LiteSpeed] [124.217.241.106] [542.289209ms] [Basic,HTTP/3,LiteSpeed]
+https://cpanel.amplifysec.com [200] [37928] [text/html] [cPanel Login] [LiteSpeed] [124.217.241.106] [498.384541ms] [HTTP/3,LiteSpeed,cPanel]
+https://mail.amplifysec.com [301] [0] [text/html] [LiteSpeed] [124.217.241.106] [amplifysec.com] [922.656208ms] [HTTP/3,LiteSpeed,PHP]
+https://www.amplifysec.com [301] [0] [text/html] [LiteSpeed] [124.217.241.106] [amplifysec.com] [951.535541ms] [HTTP/3,LiteSpeed,PHP]

@@ -1,0 +1,8 @@
+mail.amplifysec.com
+webdisk.amplifysec.com
+www.amplifysec.com
+webmail.amplifysec.com
+autodiscover.amplifysec.com
+cpanel.amplifysec.com
+cpcalendars.amplifysec.com
+cpcontacts.amplifysec.com

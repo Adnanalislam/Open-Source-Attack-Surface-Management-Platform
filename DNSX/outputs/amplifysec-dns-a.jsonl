@@ -1,0 +1,8 @@
+{"host":"www.amplifysec.com","ttl":28,"resolver":["149.112.112.112:53"],"a":["124.217.241.106"],"cname":["amplifysec.com"],"status_code":"NOERROR","timestamp":"2026-05-26T15:50:29.071056+06:00"}
+{"host":"mail.amplifysec.com","ttl":28,"resolver":["8.8.8.8:53"],"a":["124.217.241.106"],"cname":["amplifysec.com"],"status_code":"NOERROR","timestamp":"2026-05-26T15:50:29.077316+06:00"}
+{"host":"cpcontacts.amplifysec.com","ttl":28,"resolver":["9.9.9.9:53"],"a":["124.217.241.106"],"status_code":"NOERROR","timestamp":"2026-05-26T15:50:29.08586+06:00"}
+{"host":"cpanel.amplifysec.com","ttl":28,"resolver":["208.67.222.222:53"],"a":["124.217.241.106"],"status_code":"NOERROR","timestamp":"2026-05-26T15:50:29.091508+06:00"}
+{"host":"cpcalendars.amplifysec.com","ttl":300,"resolver":["1.1.1.1:53"],"a":["124.217.241.106"],"status_code":"NOERROR","timestamp":"2026-05-26T15:50:29.095356+06:00"}
+{"host":"webdisk.amplifysec.com","ttl":300,"resolver":["1.0.0.1:53"],"a":["124.217.241.106"],"status_code":"NOERROR","timestamp":"2026-05-26T15:50:29.096985+06:00"}
+{"host":"autodiscover.amplifysec.com","ttl":1800,"resolver":["208.67.220.220:53","1.0.0.1:53"],"soa":[{"name":"amplifysec.com","ns":"bryce.ns.cloudflare.com","mailbox":"dns.cloudflare.com","serial":2401483459,"refresh":10000,"retry":2400,"expire":604800,"minttl":1800}],"status_code":"NXDOMAIN","status_code_raw":3,"timestamp":"2026-05-26T15:50:29.145709+06:00"}
+{"host":"webmail.amplifysec.com","ttl":1800,"resolver":["8.8.4.4:53","8.8.8.8:53"],"soa":[{"name":"amplifysec.com","ns":"bryce.ns.cloudflare.com","mailbox":"dns.cloudflare.com","serial":2401483459,"refresh":10000,"retry":2400,"expire":604800,"minttl":1800}],"status_code":"NXDOMAIN","status_code_raw":3,"timestamp":"2026-05-26T15:50:29.19372+06:00"}

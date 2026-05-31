@@ -1,0 +1,49 @@
+[wordpress-passive-detection:plugin_slug] [http] [info] https://amplifysec.com/ ["elementor","header-footer-elementor","elementor-pro","metform","elementskit-lite"]
+[wordpress-passive-detection:theme_slug] [http] [info] https://amplifysec.com/ ["gutenify-infi"]
+[wordpress-passive-detection:plugin_slug] [http] [info] https://amplifysec.com/ ["header-footer-elementor","elementor-pro","metform","elementskit-lite","elementor"]
+[wordpress-passive-detection:theme_slug] [http] [info] https://amplifysec.com/ ["gutenify-infi"]
+[robots-txt] [http] [info] https://cpanel.amplifysec.com/robots.txt
+[robots-txt] [http] [info] https://mail.amplifysec.com/robots.txt
+[http-missing-security-headers:content-security-policy] [http] [info] https://webdisk.amplifysec.com
+[http-missing-security-headers:permissions-policy] [http] [info] https://webdisk.amplifysec.com
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] https://webdisk.amplifysec.com
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] https://webdisk.amplifysec.com
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] https://webdisk.amplifysec.com
+[http-missing-security-headers:x-frame-options] [http] [info] https://webdisk.amplifysec.com
+[http-missing-security-headers:x-content-type-options] [http] [info] https://webdisk.amplifysec.com
+[http-missing-security-headers:referrer-policy] [http] [info] https://webdisk.amplifysec.com
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] https://webdisk.amplifysec.com
+[http-missing-security-headers:strict-transport-security] [http] [info] https://webdisk.amplifysec.com
+[http-missing-security-headers:x-frame-options] [http] [info] https://cpcontacts.amplifysec.com
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] https://cpcontacts.amplifysec.com
+[http-missing-security-headers:permissions-policy] [http] [info] https://cpcontacts.amplifysec.com
+[http-missing-security-headers:x-content-type-options] [http] [info] https://cpcontacts.amplifysec.com
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] https://cpcontacts.amplifysec.com
+[http-missing-security-headers:referrer-policy] [http] [info] https://cpcontacts.amplifysec.com
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] https://cpcontacts.amplifysec.com
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] https://cpcontacts.amplifysec.com
+[http-missing-security-headers:strict-transport-security] [http] [info] https://cpcontacts.amplifysec.com
+[http-missing-security-headers:content-security-policy] [http] [info] https://cpcontacts.amplifysec.com
+[http-missing-security-headers:strict-transport-security] [http] [info] https://cpanel.amplifysec.com
+[http-missing-security-headers:content-security-policy] [http] [info] https://cpanel.amplifysec.com
+[http-missing-security-headers:permissions-policy] [http] [info] https://cpanel.amplifysec.com
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] https://cpanel.amplifysec.com
+[http-missing-security-headers:referrer-policy] [http] [info] https://cpanel.amplifysec.com
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] https://cpanel.amplifysec.com
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] https://cpanel.amplifysec.com
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] https://cpanel.amplifysec.com
+[sitemap-detect] [http] [info] https://mail.amplifysec.com/sitemap.xml
+[http-missing-security-headers:strict-transport-security] [http] [info] https://cpcalendars.amplifysec.com
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] https://cpcalendars.amplifysec.com
+[http-missing-security-headers:referrer-policy] [http] [info] https://cpcalendars.amplifysec.com
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] https://cpcalendars.amplifysec.com
+[http-missing-security-headers:content-security-policy] [http] [info] https://cpcalendars.amplifysec.com
+[http-missing-security-headers:permissions-policy] [http] [info] https://cpcalendars.amplifysec.com
+[http-missing-security-headers:x-frame-options] [http] [info] https://cpcalendars.amplifysec.com
+[http-missing-security-headers:x-content-type-options] [http] [info] https://cpcalendars.amplifysec.com
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] https://cpcalendars.amplifysec.com
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] https://cpcalendars.amplifysec.com
+[wordpress-detect:version_by_js] [http] [info] https://amplifysec.com/ ["6.9.4"]
+[wordpress-login] [http] [info] https://www.amplifysec.com/wp-login.php
+[wordpress-login] [http] [info] https://mail.amplifysec.com/wp-login.php
+[wordpress-detect:version_by_js] [http] [info] https://amplifysec.com/ ["6.9.4"]

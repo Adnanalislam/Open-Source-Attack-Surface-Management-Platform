@@ -1,0 +1,8 @@
+{"host":"webdisk.amplifysec.com","input":"amplifysec.com","sources":["hackertarget","crtsh"]}
+{"host":"www.amplifysec.com","input":"amplifysec.com","sources":["hackertarget","crtsh"]}
+{"host":"webmail.amplifysec.com","input":"amplifysec.com","sources":["crtsh"]}
+{"host":"autodiscover.amplifysec.com","input":"amplifysec.com","sources":["crtsh"]}
+{"host":"cpanel.amplifysec.com","input":"amplifysec.com","sources":["hackertarget","crtsh"]}
+{"host":"cpcalendars.amplifysec.com","input":"amplifysec.com","sources":["hackertarget","crtsh"]}
+{"host":"cpcontacts.amplifysec.com","input":"amplifysec.com","sources":["crtsh","hackertarget"]}
+{"host":"mail.amplifysec.com","input":"amplifysec.com","sources":["hackertarget","crtsh"]}

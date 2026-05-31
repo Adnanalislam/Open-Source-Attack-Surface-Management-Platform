@@ -1,0 +1,6 @@
+cpanel.amplifysec.com [[35mA[0m] [[32m124.217.241.106[0m] 
+webdisk.amplifysec.com [[35mA[0m] [[32m124.217.241.106[0m] 
+mail.amplifysec.com [[35mA[0m] [[32m124.217.241.106[0m] 
+www.amplifysec.com [[35mA[0m] [[32m124.217.241.106[0m] 
+cpcalendars.amplifysec.com [[35mA[0m] [[32m124.217.241.106[0m] 
+cpcontacts.amplifysec.com [[35mA[0m] [[32m124.217.241.106[0m] 
